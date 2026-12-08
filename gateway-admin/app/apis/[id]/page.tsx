@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useState, useMemo, useCallback } from 'react';
+import { useParams } from 'next/navigation';
 import { DataTable, StatusBadge, FormModal, get, post, put, del } from '@gateway/shared-ui';
 import type { Column } from '@gateway/shared-ui';
 import TransformationBuilder from '../../components/TransformationBuilder';
@@ -112,7 +113,8 @@ function methodColor(method: string): string {
 /*  Page                                                               */
 /* ------------------------------------------------------------------ */
 
-export default function ApiDetailPage({ params }: { params: { id: string } }) {
+export default function ApiDetailPage() {
+  const params = useParams<{ id: string }>();
   const { id } = params;
 
   const [api, setApi] = useState<ApiDetail | null>(null);

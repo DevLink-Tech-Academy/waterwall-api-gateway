@@ -56,7 +56,7 @@
         <passay.version>1.6.4</passay.version>
         <java-totp.version>1.0.1</java-totp.version>
         <java-otp.version>0.4.0</java-otp.version>
-        <bouncycastle.version>1.78.1</bouncycastle.version>
+        <bouncycastle.version>1.85</bouncycastle.version>
         <zxing.version>3.5.3</zxing.version>
         <bucket4j.version>8.10.1</bucket4j.version>
 

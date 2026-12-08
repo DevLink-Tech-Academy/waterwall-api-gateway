@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState, useCallback } from 'react';
+import { useParams } from 'next/navigation';
 import { get, post } from '@gateway/shared-ui';
 
 type Tab = 'lint' | 'score' | 'editor';
@@ -60,7 +61,8 @@ function scoreColor(score: number): string {
   return '#dc2626';
 }
 
-export default function GovernanceDetailPage({ params }: { params: { apiId: string } }) {
+export default function GovernanceDetailPage() {
+  const params = useParams<{ apiId: string }>();
   const { apiId } = params;
   const [tab, setTab] = useState<Tab>('lint');
 

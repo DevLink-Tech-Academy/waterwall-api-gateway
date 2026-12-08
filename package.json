@@ -12,5 +12,8 @@
     "build:portal": "cd gateway-portal && npm run build",
     "build:admin": "cd gateway-admin && npm run build",
     "build:all": "npm run build:portal && npm run build:admin"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
   }
 }
